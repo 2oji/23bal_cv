@@ -17,5 +17,5 @@ git config --local user.signingkey <3AA5C3437XXXXXBD2>
 >[!TIP]
 > **For Verified Signatures**
 >```shell
-> export GPG_TTY=$(tty)`**
+> export GPG_TTY=$(tty)
 >```
